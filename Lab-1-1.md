@@ -6,7 +6,16 @@
 ## Lab-specific Questions
 * N/A
 ## Useful Commands
-* [[ipconfig]]
-* [[ping]]
-* [[tracert]]
-* [[nslookup]]
+* ipconfig
+  * used to view information about the IP address of your device and certain connected devices
+  * Syntax: ipconfig /all or /ipconfig
+* ping
+  * sends 4 packets to a given IP address and checks for a response
+  * Syntax: ping \<ipaddress>
+* tracert
+  * similar functionality to ping, but shows the exact path the sent packet takes to reach its destination
+  * Syntax: tracert \<webaddress>
+* nslookup
+  * used to get the domain name or IP address of a given DNS record
+  * Syntax: nslookup (opens prompt for address input)
+    * input web address of DNS record you want to lookup
