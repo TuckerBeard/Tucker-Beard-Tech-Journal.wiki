@@ -1,6 +1,6 @@
 # Lab 8-2
 ## One-sentence summary of lab
-* In this lab, I practiced subnetting and 
+* In this lab, I practiced subnetting and static routing in packet tracer.
 ## Problems & their solutions
 * N/A
 ## Lab-specific Questions
