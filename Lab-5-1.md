@@ -1,4 +1,4 @@
-# Lab 4-2
+# Lab 5-1
 ## One-sentence summary of lab
 * In this lab, I learned how to create multiple LANs in packet tracer and how to connect said LANs using a router, as well as how to save router settings.
 ## Problems & their solutions
