@@ -1,4 +1,4 @@
-# Lab 9-1
+# Lab 9-2
 ## One-sentence summary of lab
 * In this lab, I learned how to configure OSPFv2 in packet tracer, as well as how to view OSPF routing table data.
 ## Problems & their solutions
