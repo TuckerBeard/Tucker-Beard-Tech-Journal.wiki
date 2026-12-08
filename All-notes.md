@@ -1,13 +1,9 @@
-j8/28/2026 Notes
+8/28/2026 Notes
 OSI model of data networking
 7 layers
 Each layer encapsulates data a little more
 7: application layer
-
-
 6: presentation layer
-
-
 5: session layer
 Network: session setup & teardown
 Letter analogy: tracking number
